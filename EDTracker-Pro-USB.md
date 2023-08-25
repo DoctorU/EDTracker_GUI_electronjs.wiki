@@ -7,15 +7,15 @@ Here's what I've reverse engineered from EDTracker Pro.
 (Obtained with the help of https://github.com/rkprojects/usb-hid-rd-viewer )
 
 ```
-Usage Page(0x1)
-Usage(0x4)
+Usage Page(0x1) = General Desktop Page
+Usage(0x4) = Joystick
 Collection(0x1)
-  Usage(0x1)
+  Usage(0x1) = Pointer
   Collection(0x0)
     Report ID(0x1)
-    Usage(0x30)
-    Usage(0x31)
-    Usage(0x32)
+    Usage(0x30) = X
+    Usage(0x31) = Y
+    Usage(0x32) = Z
     Logical Minimum(0x8000)
     Logical Maximum(0x7fff)
     Report Size(0x10)
