@@ -10,4 +10,4 @@ ED Tracker Pro consists of a wireless USB dongle that communicates.
 
 Talking to this requires understanding of USB and HID. 
 
-Look for details under [EDTracker Pro USB](EDTrackerPro/usb.md).
+Look for details under [EDTracker Pro USB](EDTracker-Pro-usb.md).
